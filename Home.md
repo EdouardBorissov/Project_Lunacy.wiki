@@ -2,14 +2,15 @@ Welcome to the Project_Lunacy wiki!
 
 **PROJECT GOALS**
 SHORT TERM
--Implement very responsive movement with camera that adjusts to show more in the direction the player is facing.
--Implement AI that chooses when to attack/parry.
--Implement fun melee combat that works well with colliders.
+-Implement very responsive movement (done)
+-Camera that adjusts to show more in the direction the player is facing.
+-Implement AI that chooses when to attack/parry.(working on the parry part)
+-Implement fun melee combat that works well with colliders.(done-ish)
 
 MID TERM
--Add time based dodge roll that simulates invincibility frames.
+-Add time based dodge roll that simulates invincibility frames.(got the dodge working, need to work on the invincibility frames)
 -Add a Parry mechanic.
--Add basic animations to add attack readability.
+-Add basic animations to add attack readability.(done)
 -Add basic sounds.
 
 LONG TERM
