@@ -1,0 +1,5 @@
+-A : Move Left
+-D : Move Right
+-Left Shift: Dodge in the opposite direction that the Player is facing in.
+-Left Click: Attack with one of the three attack, based on how high or low the Player's mouse is. 
+-Spacebar : Jump
